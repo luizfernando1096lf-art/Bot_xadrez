@@ -216,6 +216,7 @@ tempo nativo do Stockfish.
 ## Testes
 
 ```powershell
+python -m pip install -r requirements-dev.txt
 python -m pytest -q
 ```
 
@@ -249,6 +250,7 @@ Bot_xadrez/
 ├── LICENSE                 # MIT (código original do projeto)
 ├── THIRD_PARTY_NOTICES.md  # aviso sobre o Stockfish (GPLv3, processo separado)
 ├── requirements.txt
+├── requirements-dev.txt    # dependências de teste (pytest)
 └── pyproject.toml
 ```
 

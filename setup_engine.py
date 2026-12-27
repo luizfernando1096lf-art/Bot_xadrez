@@ -102,11 +102,14 @@ def _extract_zip(archive: Path, binary_target: Path) -> None:
 def _extract_tar(archive: Path, binary_target: Path) -> None:
     with tarfile.open(archive, "r:gz") as bundle:
         members = [member for member in bundle.getmembers() if member.isfile()]
-        candidates = [
-            member
-            for member in members
-            if member.name.rsplit("/", 1)[-1].lower() == "stockfish"
-        ]
+        candidates = []
+        for member in members:
+            parts = member.name.split("/")
+            base = parts[-1].lower()
+            # O release oficial traz o binário como "stockfish/stockfish-<plataforma>-universal"
+            # (ou "stockfish/stockfish" em tarballs antigos/simplificados), na raiz do pacote.
+            if base == "stockfish" or (len(parts) <= 2 and base.startswith("stockfish-")):
+                candidates.append(member)
         if not candidates:
             raise RuntimeError("O arquivo baixado não contém o executável do Stockfish.")
         chosen = sorted(candidates, key=lambda member: (len(member.name), member.name))[0]

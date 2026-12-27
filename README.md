@@ -223,7 +223,7 @@ A suíte cobre configuração/relógio, validação do livro interno, livro Poly
 sintético, extração dos arquivos do Stockfish, handshake UCI, opções, `stop`/`isready`
 durante busca, teto de tempo, análise sem livro, placar/forfeit e uma partida curta
 completa com PGN e JSON (marcada como `integration`). Na última execução local:
-**43 testes passaram**. O workflow [`ci.yml`](.github/workflows/ci.yml) roda os
+**44 testes passaram**. O workflow [`ci.yml`](.github/workflows/ci.yml) roda os
 mesmos testes no GitHub Actions (Ubuntu + Python 3.13), baixando o Stockfish 19 pelo
 `setup_engine.py`.
 

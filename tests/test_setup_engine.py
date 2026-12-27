@@ -26,11 +26,17 @@ def test_extract_stockfish_from_windows_zip(tmp_path):
     assert (engine_dir / "Stockfish-AUTHORS").read_text() == "Stockfish developers"
 
 
-def test_extract_stockfish_from_unix_tarball(tmp_path):
+@pytest.mark.parametrize(
+    "binary_name",
+    ["stockfish/stockfish", "stockfish/stockfish-linux-x86-64-universal"],
+)
+def test_extract_stockfish_from_unix_tarball(tmp_path, binary_name):
     archive = tmp_path / "stockfish.tar.gz"
     with tarfile.open(archive, "w:gz") as bundle:
         for name, payload in (
-            ("stockfish/stockfish", b"fake-binary"),
+            (binary_name, b"fake-binary"),
+            ("stockfish/README.md", b"nao e o executavel"),
+            ("stockfish/src/stockfish-extra.txt", b"codigo fonte"),
             ("stockfish/Copying.txt", b"GPLv3"),
             ("stockfish/AUTHORS", b"Stockfish developers"),
         ):

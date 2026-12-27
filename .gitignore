@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Binário baixado por setup_engine.py (rode o script para reinstalar)
+engine/stockfish
+engine/stockfish.exe
+engine/*.download
+
+# Artefatos locais de teste/benchmark
+games_test/
+games_bench/
+*.log

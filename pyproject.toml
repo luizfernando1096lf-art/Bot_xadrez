@@ -1,0 +1,12 @@
+[project]
+name = "rapidbot-xadrez"
+version = "1.0.0"
+description = "Bot UCI de xadrez (RapidBot) com backend Stockfish, livro de aberturas e arena de partidas rápidas."
+requires-python = ">=3.10"
+dependencies = ["chess>=2.0,<3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: testes mais lentos que iniciam o Stockfish e/ou jogam uma partida curta",
+]

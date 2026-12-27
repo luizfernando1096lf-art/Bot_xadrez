@@ -1,0 +1,70 @@
+{
+  "match_id": "20261225-161304",
+  "date": "2026-12-25T16:35:42",
+  "bot": {
+    "name": "RapidBot 1.0.0",
+    "threads": 8,
+    "hash_mb": 512,
+    "max_think_ms": 2000,
+    "move_overhead_ms": 30,
+    "own_book": true,
+    "book_file": null
+  },
+  "opponent": {
+    "full_strength": false,
+    "elo": 2800,
+    "threads": 1,
+    "hash_mb": 64,
+    "name": "Stockfish 19 (UCI_Elo 2800, 1 thread)"
+  },
+  "time_control": {
+    "label": "10+0",
+    "initial_ms": 600000,
+    "increment_ms": 0
+  },
+  "games_played": 2,
+  "bot_wins": 2,
+  "draws": 0,
+  "opponent_wins": 0,
+  "bot_score": 2.0,
+  "score": "2/2",
+  "summary_path": "games\\20261225-161304_summary.json",
+  "games": [
+    {
+      "round": 1,
+      "bot_color": "white",
+      "result": "1-0",
+      "bot_score": 1.0,
+      "bot_win": true,
+      "draw": false,
+      "reason": "checkmate",
+      "pgn_termination": "Normal",
+      "moves": 77,
+      "pgn_path": "games\\20261225-161304_g01_10+0_vs_elo2800.pgn",
+      "bot_name": "RapidBot 1.0.0",
+      "opponent_name": "Stockfish 19 (UCI_Elo 2800, 1 thread)",
+      "bot_time_used_ms": 70093,
+      "opponent_time_used_ms": 592980,
+      "book_moves": 2,
+      "error": null
+    },
+    {
+      "round": 2,
+      "bot_color": "black",
+      "result": "0-1",
+      "bot_score": 1.0,
+      "bot_win": true,
+      "draw": false,
+      "reason": "checkmate",
+      "pgn_termination": "Normal",
+      "moves": 106,
+      "pgn_path": "games\\20261225-161304_g02_10+0_vs_elo2800.pgn",
+      "bot_name": "RapidBot 1.0.0",
+      "opponent_name": "Stockfish 19 (UCI_Elo 2800, 1 thread)",
+      "bot_time_used_ms": 94019,
+      "opponent_time_used_ms": 599050,
+      "book_moves": 3,
+      "error": null
+    }
+  ]
+}

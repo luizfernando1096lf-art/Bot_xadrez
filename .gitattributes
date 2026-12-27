@@ -1,0 +1,12 @@
+# Normaliza textos para LF no repositório; binários ficam intactos.
+* text=auto eol=lf
+
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.pgn text eol=lf
+*.txt text eol=lf
+*.bin binary
+*.exe binary
